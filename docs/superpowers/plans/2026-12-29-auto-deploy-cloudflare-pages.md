@@ -30,5 +30,5 @@
 **Files:**
 - Create: `.github/workflows/deploy-pages.yml`
 
-- [x] **Step 1: Create workflow** with push, successful `workflow_run`, and manual triggers, checkout `main`, copy `_worker.js` to `dist/`, and run `wrangler-action@v4` `pages deploy`.
+- [x] **Step 1: Create workflow** with push, successful `workflow_run`, and manual triggers, checkout `main`, copy `_worker.js` to `dist/`, and run `wrangler-action@v4` `pages deploy .` from `workingDirectory: dist` (avoids root `wrangler.toml` warning).
 - [x] **Step 2: Validate YAML** with a YAML parser and inspect `git diff`.

@@ -40,5 +40,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: "565588e5c87e086eee313b53844416a4"
-          command: pages deploy dist --project-name=vpn --branch=main --commit-dirty=true
+          workingDirectory: dist
+          command: pages deploy . --project-name=vpn --branch=main --commit-dirty=true
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
